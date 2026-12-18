@@ -1,0 +1,13 @@
+# Build context for the FlowerPose replication image: only what the demo needs.
+*
+!docker
+!pose estimation/Pose_Estimation_All.py
+!Final Results/Test3 Final
+!FinalDatasets/Data4
+!FinalDatasets/Data5
+!FinalDatasets/Data6
+!FinalDatasets/Data7
+!FinalDatasets/Data8
+!FinalDatasets/Data9
+!FinalDatasets/Data10
+FinalDatasets/*/data*.txt
